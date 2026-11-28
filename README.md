@@ -1,5 +1,5 @@
 BlueROV2 Heavy - Controllo adattivo di un ROV completamente attuato
-Questo repository contiene il codice sorgente, i modelli di simulazione e la documentazione sviluppati per la Tavola 1 del modulo di Controllo dei Robot (esame di Robotica) di [CORSO DI LAUREA, UNIVERSITÀ], A.A. [ANNO ACCADEMICO].
+Questo repository contiene il codice sorgente, i modelli di simulazione e la documentazione sviluppati per la Tavola 1 del modulo di Controllo dei Robot di Laurea Magistrale in Robotica e Automazione dell'Università di Pisa (A.A. 2025/2026).
 
 Panoramica del Progetto: L'obiettivo del progetto è lo studio del controllo del BlueROV2 Heavy, un veicolo subacqueo a sei gradi di libertà con 8 propulsori, in presenza di incertezza parametrica. Il veicolo è modellato in coordinate di Eulero con la formulazione lagrangiana vista a lezione, e su di esso si confrontano la coppia calcolata e tre schemi adattivi (Craig, Li-Slotine, backstepping adattivo).
 Il lavoro permette di:
